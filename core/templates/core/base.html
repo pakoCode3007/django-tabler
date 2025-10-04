@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Mi Proyecto{% endblock %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://unpkg.com/@tabler/core@latest/dist/css/tabler.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="page">
+    <header class="navbar navbar-expand-md navbar-light">
+      <div class="container-xl">
+        <a class="navbar-brand" href="#">Mi Proyecto</a>
+      </div>
+    </header>
+
+    <div class="page-wrapper">
+      <div class="container-xl mt-4">
+        {% block content %}
+        {% endblock %}
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/@tabler/core@latest/dist/js/tabler.min.js"></script>
+</body>
+</html>
