@@ -1,0 +1,132 @@
+{% extends "core/base.html" %}
+
+{% block title %}Model {% endblock %}
+
+{% block content %}
+<h3>Select IA model and tune model prarameters here.</h3>
+<div class="row row-cards">
+    <!-- Card 1 -->
+    <div class="col-sm-12 col-lg-12">
+        <div class="card" style="height: 200px;">
+            <div class="card-header" style="border-bottom: none;">
+                <h1>AI Creativity</h1>
+            </div>
+            <div class="card-body">
+                <div class="row row-cards" style="width: 100%;">
+                    <div class="col-12">
+                        <span class="text-muted" style="text-align: center;">
+                            Lower values make responses more focused and predictable. Higher values make them more creative and varied.
+                        </span>
+                    </div>
+                    <div class="col-12">
+                        <div class="row row-cards">
+                            <input type="range" class="form-range" min="0" max="100" value="0" id="range4">
+                            <output for="range4" id="rangeValue" aria-hidden="true"></output>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer" style="background-color: transparent;border-top: none;">
+            </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-sm-12 col-lg-12">
+        <div class="card" style="height: 200px;">
+            <div class="card-header" style="border-bottom: none;">
+                <div class="row row-cards" >
+                    <div class="col-11">
+                        <h1>Answer Source Settings</h1>
+                    </div>
+                    <div class="col-1">
+                        <div class="circle-icon info">?</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="row row-cards" >
+                    <div class="col-12">
+                        <span class="text-muted" style="text-align: center;">
+                            Tell the bot how to decide between your content, ChatGPT, and online search.
+                        </span>
+                    </div>
+                    <div class="col-12">
+                        <div class="alert-warning">
+                            <div class="alert-icon">!</div>
+                            <div class="alert-message">
+                                Answer Sources feature requires Paid plan. <a href="#">Upgrade your plan</a> to access this feature.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer" style="background-color: transparent;border-top: none;">
+            </div>
+        </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-sm-12 col-lg-12">
+        <div class="card" style="height: 300px;">
+            <div class="card-header" style="border-bottom: none;">
+                <h1>AI Instruction Prompt</h1>
+            </div>
+            <div class="card-body">
+                <div class="row row-cards" >
+                    <div class="col-8">
+                        <div class="row row-cards" >
+                            <div class="col-12">
+                                <span class="text-muted" style="text-align: center;">
+                                    Give instructions here to tune the behaviour of the bot. 
+                                    You can simply explain how you want the bot to behave. 
+                                    This will be used as part of the prompt to the AI model.
+                                </span>
+                            </div>
+                            <div class="col-4">
+                                <select class="form-select" style="background-color: #9ca3af1f;">
+                                    <option selected>General Customer Service</option>
+                                </select>
+                            </div>
+                            <div class="col-4">
+                                
+                            </div>
+                            <div class="col-4" style="display: flex;">
+                                <a class="btn btn-secondary" href="#" style="width: 100%;">Delete Prompt</a>
+                                <a class="btn btn-info" href="#" style="width: 100%;margin-left: 10px;">Add Prompt</a>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="3" placeholder="Chatbot Role and Function" style="background-color: #e5e7eb;resize: none;"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="row row-cards" >
+                            <div class="col-1">
+                                <div class="circle-icon neutral">!</div>
+                            </div>
+                            <div class="col-11">
+                                <h4>PROMPT ENGINEERING TIPS</h4>
+                            </div>
+                            <div class="col-1">
+                                <div class="circle-icon neutral">!</div>
+                            </div>
+                            <div class="col-11">
+                                <h4>NO ANSWER PROMPT TIPS</h4>
+                            </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer" style="background-color: transparent;border-top: none;">
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    const rangeInput = document.getElementById('range4');
+    const rangeValue = document.getElementById('rangeValue');
+    rangeInput.addEventListener('input', function() {
+        rangeValue.textContent = this.value+ '%';
+    });
+    rangeValue.textContent = rangeInput.value; // Set initial value
+</script>
+{% endblock %}

@@ -1,0 +1,129 @@
+{% extends "core/base.html" %}
+
+{% block title %}Add Data{% endblock %}
+
+{% block content %}
+<div class="row row-cards">
+    <div class="col-6">
+        <div class="row row-cards">
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 500px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <h1>Train From Link</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <span class="">
+                                    Enter the link to a webpage and we will visit all the pages
+                                    starting from it and list them four you choose from.
+                                </span>
+                            </div>
+                            <div class="col-12">
+                                <div class="row row-cards">
+                                    <div class="col-2">
+                                        <button class="btn btn-primary" style="width: 100%;">
+                                            Full Website
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Webpage
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Pdf
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Word Doc
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Excel/Csv
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="row row-cards">
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Youtube
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Freshdesk
+                                        </button>
+                                    </div>
+                                    <div class="col-2">
+                                        <button class="btn btn-secondary" style="width: 100%;">
+                                            Sitemap
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-10">
+                                <input type="text" class="form-control" placeholder="Enter the target link" style="background-color: #9ca3af1f;">
+                            </div>
+                            <div class="col-2">
+                                <a class="btn btn-secondary" href="#" >Start</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-6">
+        <div class="row row-cards">
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 500px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-7">
+                                <h1>Upload Document</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <div style="background-color: #fff; border-radius: 10px;padding: 10px;border-style: dotted;height: 300px;display: flex;justify-content: center;align-items: anchor-center;">
+                                    <span class="text-muted" style="text-align: center;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="#17c9f1" class="bi bi-cloud-arrow-up-fill" viewBox="0 0 16 16" id="Cloud-Arrow-Up-Fill--Streamline-Bootstrap" height="35" width="35">
+                                            <path d="M8 2a5.53 5.53 0 0 0 -3.594 1.342c-0.766 0.66 -1.321 1.52 -1.464 2.383C1.266 6.095 0 7.555 0 9.318 0 11.366 1.708 13 3.781 13h8.906C14.502 13 16 11.57 16 9.773c0 -1.636 -1.242 -2.969 -2.834 -3.194C12.923 3.999 10.69 2 8 2m2.354 5.146a0.5 0.5 0 0 1 -0.708 0.708L8.5 6.707V10.5a0.5 0.5 0 0 1 -1 0V6.707L6.354 7.854a0.5 0.5 0 1 1 -0.708 -0.708l2 -2a0.5 0.5 0 0 1 0.708 0z" stroke-width="1"></path>
+                                        </svg>
+                                        <h2>Choose a file or drag it there</h2>
+                                        <h4>Only txt, pdf, docx, doc, csv, lsx files are allowed.</h4>
+                                        <h4>Each file should be less than 20.00 MB.</h4>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <a class="btn btn-secondary" href="#" style="float: right;width: 25%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

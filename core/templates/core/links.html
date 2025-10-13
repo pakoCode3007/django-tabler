@@ -1,0 +1,180 @@
+{% extends "core/base.html" %}
+
+{% block title %}Links {% endblock %}
+
+{% block content %}
+<div class="row row-cards">
+    <!-- Card 1 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-6">
+                        <div class="text-muted">Crawled Links</div>
+                    </div>
+                    <div class="col-6">
+                        <div class="text-muted d-flex align-items-center">
+                            <span class="bg-lightgray-lt text-lightgray avatar me-3" style="border-radius: 60%;float: right;">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 14" id="Chat-Bubble-Oval-Notification--Streamline-Core" height="14" width="14">
+                                <g id="chat-bubble-oval-notification--messages-message-bubble-chat-oval-notify-ping">
+                                    <path id="Vector" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" d="M6.11355 0.584961C5.03424 0.738474 4.01116 1.16205 3.1392 1.8164c-0.87195 0.65435 -1.56456 1.51829 -2.01358 2.5117C0.676598 5.32151 0.4857 6.41222 0.570628 7.49909c0.084929 1.08686 0.442932 2.13468 1.040812 3.04631L0.525757 13.4737l3.635553 -0.6573c0.93484 0.4578 1.96642 0.6831 3.00701 0.6567 1.0406 -0.0264 2.05944 -0.3036 2.96988 -0.8082 0.9105 -0.5046 1.6856 -1.2217 2.2595 -2.0901 0.5739 -0.86844 0.9295 -1.86263 1.0368 -2.89802" stroke-width="1"></path>
+                                    <path id="Vector_2" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" d="M10.9841 5.50511c1.3753 0 2.4901 -1.11486 2.4901 -2.4901 0 -1.37525 -1.1148 -2.490108 -2.4901 -2.490108 -1.37522 0 -2.49008 1.114858 -2.49008 2.490108 0 1.37524 1.11486 2.4901 2.49008 2.4901Z" stroke-width="1"></path>
+                                </g>
+                                </svg>
+                            </span>
+                            <i class="circle-traffic-light green-circle"></i>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2" style="font-size: 36px;font-weight: bold;">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-12">
+                        <div class="text-muted">Chars</div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2"><span style="font-size: 36px;font-weight: bold;">0</span> / 500K</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-12">
+                        <div class="text-muted d-flex align-items-center">
+                            <i class="circle-traffic-light green-circle"></i>Indexed
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2"><span style="font-size: 36px;font-weight: bold;">0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-12">
+                        <div class="text-muted d-flex align-items-center">
+                            <i class="circle-traffic-light blue-circle"></i>Pending
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2"><span style="font-size: 36px;font-weight: bold;">0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-12">
+                        <div class="text-muted d-flex align-items-center">
+                            <i class="circle-traffic-light red-circle"></i>Failed
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2"><span style="font-size: 36px;font-weight: bold;">0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-sm-12 col-lg-2">
+        <div class="card">
+            <div class="card-body">
+                <div class="row row-cards">
+                    <div class="col-12">
+                        <div class="text-muted d-flex align-items-center">
+                            <i class="circle-traffic-light orange-circle"></i>No Space
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="h2"><span style="font-size: 36px;font-weight: bold;">0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-2">
+        <div class="row row-cards">
+            <div class="col-8">
+                <input type="text" class="form-control" placeholder="Search" style="background-color: #fff;color: lightgray;">
+            </div>
+            <div class="col-2">
+                <a class="btn btn-primary" href="#" >
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" id="Diagram-Dash-Circle--Streamline-Ultimate" height="20" width="20">
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="m1 15.5121 2.28356 -3.5042 3.5052 2.2836" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M13.1255 2.14805c0.6705 -0.00197 1.3409 0.06409 1.9976 0.1972" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M16.9692 2.91705c0.6183 0.26129 1.2079 0.58371 1.761 0.9643" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M20.2051 5.12573c0.4683 0.48215 0.8874 1.01064 1.2482 1.57759" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M22.3296 8.41693c0.2435 0.62512 0.424 1.27292 0.5354 1.93447" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M23 12.2791c-0.0177 0.6704 -0.1045 1.3379 -0.2573 1.9907" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M22.1176 16.0978c-0.2785 0.6106 -0.6188 1.1911 -1.0155 1.7324" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M19.8152 19.2678c-0.493 0.4535 -1.0323 0.8578 -1.6082 1.2019" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M16.462 21.296c-0.631 0.2248 -1.2847 0.3845 -1.9493 0.4772" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M12.5805 21.852c-0.6697 -0.0373 -1.3337 -0.1431 -1.9819 -0.3155" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M8.7853 20.8552c-0.60133 -0.2974 -1.17087 -0.6552 -1.69985 -1.0678" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M5.69072 18.4583c-0.4394 -0.5073 -0.82593 -1.058 -1.15361 -1.6437" stroke-width="1"></path>
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" d="M3.76091 15.0458c-0.31656 -0.9815 -0.47726 -2.0066 -0.47624 -3.0379" stroke-width="1"></path>
+                    </svg>
+                </a>
+            </div>
+            <!-- <div class="col-2"></div> -->
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-2">
+        <div class="row row-cards">
+            <div class="col-7">
+                <input type="text" class="form-control" placeholder="Retrain the bot" style="background-color: #fff;color: lightgray;">
+            </div>
+            <div class="col-5">
+                <input type="text" class="form-control" placeholder="Delete" style="background-color: #fff;color: lightgray;">
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-2">
+
+    </div>
+    <div class="col-sm-12 col-lg-2">
+
+    </div>
+    <div class="col-sm-12 col-lg-4">
+        <div class="row row-cards">
+            <div class="col-1">
+                <div class="circle-traffic-light green-circle"></div>
+            </div>
+            <div class="col-11">
+                <a class="btn btn-primary" href="{% url 'add_links' %}" style="width: 100%;">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="Link-Round--Streamline-Solar-Ar" height="20" width="20">
+                        <path d="M10 15h2c3.3137 0 6 -2.6863 6 -6 0 -3.31371 -2.6863 -6 -6 -6H8C4.68629 3 2 5.68629 2 9c0 1.5367 0.57771 2.9385 1.52779 4M14 9h-2c-3.31371 0 -6 2.6863 -6 6s2.68629 6 6 6h4c3.3137 0 6 -2.6863 6 -6 0 -1.5367 -0.5777 -2.9385 -1.5278 -4" stroke="#ffffff" stroke-linecap="round" stroke-width="1.5"></path>
+                    </svg>
+                    <span style="margin-left: 5px;">Add Links / Upload Docs</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-12">
+        <textarea class="form-control" rows="2" placeholder="No links found" style="background-color: #fff;color: lightgray;resize: none;"></textarea>
+    </div>
+</div>
+{% endblock %}

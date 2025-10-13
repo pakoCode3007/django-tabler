@@ -1,0 +1,158 @@
+{% extends "core/base.html" %}
+
+{% block title %}Q&A {% endblock %}
+
+{% block content %}
+<h3>Use this section to add frequently asked questions and the responses the chatbot should provide.</h3>
+<br><br>
+<div class="row row-cards">
+    <div class="col-sm-12 col-lg-3">
+        <div class="row row-cards">
+            <div class="col-5">
+                <input type="text" class="form-control" placeholder="Search" style="background-color: #fff;color: lightgray;">
+            </div>
+            <div class="col-7">
+                <a class="btn btn-success" href="#" >
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="Upload-Minimalistic--Streamline-Solar-Ar" height="24" width="24">
+                        <path d="M3 15c0 2.8284 0 4.2426 0.87868 5.1213C4.75736 21 6.17157 21 9 21h6c2.8284 0 4.2426 0 5.1213 -0.8787C21 19.2426 21 17.8284 21 15" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+                        <path d="M12 16V3m0 0 4 4.375M12 3 8 7.375" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+                    </svg>
+                    <span style="margin-left: 5px;">Upgrade for self improving Q&A</span>
+                </a>
+            </div>
+            <!-- <div class="col-2"></div> -->
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-1">
+
+    </div>
+    <div class="col-sm-12 col-lg-3">
+        <div class="row row-cards">
+            <div class="col-4">
+                <a class="btn btn-info" href="#" style="width: 100%;">
+                    <span style="margin-left: 5px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="Plus--Streamline-Font-Awesome" height="16" width="16">
+                            <!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.-->
+                            <path d="M9.20615357142857 1.3661535714285713C9.20615357142857 0.699 8.667153571428571 0.16 8 0.16s-1.2061535714285714 0.539 -1.2061535714285714 1.2061535714285714v5.4276928571428575H1.3661535714285713C0.699 6.793846428571428 0.16 7.332846428571429 0.16 8s0.539 1.2061535714285714 1.2061535714285714 1.2061535714285714h5.4276928571428575v5.4276928571428575c0 0.6671535714285713 0.539 1.2061535714285714 1.2061535714285714 1.2061535714285714s1.2061535714285714 -0.539 1.2061535714285714 -1.2061535714285714V9.20615357142857h5.4276928571428575c0.6671535714285713 0 1.2061535714285714 -0.539 1.2061535714285714 -1.2061535714285714s-0.539 -1.2061535714285714 -1.2061535714285714 -1.2061535714285714H9.20615357142857V1.3661535714285713Z" fill="#ffffff" stroke-width="0.0357"></path>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+            <div class="col-4">
+                <a class="btn btn-dark" href="#" style="width: 100%;">
+                    <span style="margin-left: 5px;">Save</span>
+                </a>
+            </div>
+            <div class="col-4">
+                <a class="btn btn-secondary" href="#" style="width: 100%;">
+                    <span style="margin-left: 5px;">Delete (0)</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-2">
+        
+    </div>
+    <div class="col-sm-12 col-lg-3">
+        <div class="row row-cards">
+            <div class="col-11">
+                <a class="btn btn-info" href="#" style="width: 40%;float: right;">
+                    <span style="margin-left: 5px;">Export all</span>
+                </a>
+            </div>
+            <div class="col-1 align-items-center" style="display: flex;justify-content: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="Ellipsis-Vertical--Streamline-Font-Awesome" height="35" width="35">
+                    <!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.-->
+                    <path d="M8 11.7748125c-1.5646875 0 -2.542625 1.693825 -1.760275 3.0488875C6.6028125 15.4525875 7.273825 15.84 8 15.84c1.5646875 0 2.542625 -1.693825 1.760275 -3.0488875 -0.3630875 -0.6288875 -1.0341 -1.0163 -1.760275 -1.0163Zm0 -5.8074c-1.5646875 0 -2.542625 1.693825 -1.760275 3.0488875 0.3630875 0.6288875 1.0341 1.0162875 1.760275 1.0162875 1.5646875 0 2.542625 -1.693825 1.760275 -3.0488875 -0.3630875 -0.6288875 -1.0341 -1.0162875 -1.760275 -1.0162875Zm2.0325875 -3.774825c0 -1.5646875 -1.693825 -2.5426125 -3.0488875 -1.760275 -0.6288875 0.3630875 -1.0162875 1.0341 -1.0162875 1.760275 0 1.5647 1.693825 2.542625 3.0488875 1.7602875 0.6288875 -0.3630875 1.0162875 -1.0341125 1.0162875 -1.7602875Z" fill="#000000" stroke-width="0.125"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-lg-12">
+        <div class="row row-cards">
+            <div class="col-1" style="display: flex;align-items: center;">
+                <input type="checkbox" class="form-check-input" id="selectAll">
+                <a class="btn btn-light" href="#" style="width: 100%;background-color: white;margin-left: 10px;">Indexed</a>
+            </div>
+        </div>
+    </div>
+    <!-- Card 1 -->
+    <div class="col-sm-12 col-lg-12">
+        <div class="card" style="height: 340px;">
+            <div class="card-header" style="border-bottom: none;">
+            </div>
+            <div class="card-body">
+                <div class="row row-cards" style="width: 90%; margin: 0 auto;">
+                    <div class="col-1" style="align-content: space-around;">
+                        <input type="checkbox" class="form-check-input" id="select1">
+                    </div>
+                    <div class="col-11">
+                        <div class="row row-cards">
+                            <div class="col-10">
+                                <span class="text-muted" style="text-align: center;">
+                                    Question
+                                </span>
+                            </div>
+                            <div class="col-2">
+                                <div class="text-muted d-flex align-items-center" style="float: inline-end;">
+                                    <i class="circle-traffic-light green-circle"></i>Indexed
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="1" placeholder="TEST 2" style="background-color: #e5e7eb;resize: none;"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="3" placeholder="ABC 2" style="background-color: #e5e7eb;resize: none;"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-dark" href="#" style="float: right;width: 15%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer" style="background-color: transparent;border-top: none;">
+            </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-sm-12 col-lg-12">
+        <div class="card" style="height: 340px;">
+            <div class="card-header" style="border-bottom: none;">
+            </div>
+            <div class="card-body">
+                <div class="row row-cards" style="width: 90%; margin: 0 auto;">
+                    <div class="col-1" style="align-content: space-around;">
+                        <input type="checkbox" class="form-check-input" id="select1">
+                    </div>
+                    <div class="col-11">
+                        <div class="row row-cards">
+                            <div class="col-10">
+                                <span class="text-muted" style="text-align: center;">
+                                    Question
+                                </span>
+                            </div>
+                            <div class="col-2">
+                                <div class="text-muted d-flex align-items-center" style="float: inline-end;">
+                                    <i class="circle-traffic-light green-circle"></i>Indexed
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="1" placeholder="TEST 2" style="background-color: #e5e7eb;resize: none;"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="3" placeholder="ABC 2" style="background-color: #e5e7eb;resize: none;"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-dark" href="#" style="float: right;width: 15%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer" style="background-color: transparent;border-top: none;">
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

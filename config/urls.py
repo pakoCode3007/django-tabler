@@ -16,9 +16,17 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from core.views import home
+from core.views import home, links, add_links, text_train_chatbot, quality, model, test_bot, appearance, settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', home, name='home'),
+    path('links/', links, name='links'),
+    path('add_links/', add_links, name='add_links'),
+    path('text_train_chatbot/', text_train_chatbot, name='text_train_chatbot'),
+    path('quality/', quality, name='quality'),
+    path('model/', model, name='model'),
+    path('test_bot/', test_bot, name='test_bot'),
+    path('appearance/', appearance, name='appearance'),
+    path('settings/', settings, name='settings'),
 ]

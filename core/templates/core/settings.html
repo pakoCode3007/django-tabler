@@ -1,0 +1,261 @@
+{% extends "core/base.html" %}
+
+{% block title %}Settings{% endblock %}
+
+{% block content %}
+<h3>Use these settings to add security, team members, custom domains and to delete your chatbot.</h3>
+<div class="row row-cards">
+    <div class="col-6">
+        <div class="row row-cards">
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-6">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-3">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="Smile-Square--Streamline-Solar-Ar" height="24" width="24">
+                                        <path d="M9 16c0.85038 0.6303 1.8846 1 3 1s2.1496 -0.3697 3 -1" stroke="#000000" stroke-linecap="round" stroke-width="1.5"></path>
+                                        <path fill="#000000" d="M14 10.5a1 1.5 0 1 0 2 0 1 1.5 0 1 0 -2 0" stroke-width="1.5"></path>
+                                        <path fill="#000000" d="M8 10.5a1 1.5 0 1 0 2 0 1 1.5 0 1 0 -2 0" stroke-width="1.5"></path>
+                                        <path d="M2 12c0 -4.71405 0 -7.07107 1.46447 -8.53553C4.92893 2 7.28595 2 12 2c4.714 0 7.0711 0 8.5355 1.46447C22 4.92893 22 7.28595 22 12c0 4.714 0 7.0711 -1.4645 8.5355C19.0711 22 16.714 22 12 22c-4.71405 0 -7.07107 0 -8.53553 -1.4645C2 19.0711 2 16.714 2 12Z" stroke="#000000" stroke-width="1.5"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-9">
+                                <h1>Basic</h1>
+                            </div>
+                            <div class="col-12">
+                                <div class="text-muted">Enter a name for your bot</div>
+                            </div>
+                            <div class="col-12">
+                                <input type="text" class="form-control" placeholder="ChatIATest" style="background-color: #9ca3af1f;">
+                            </div>
+                            <div class="col-2">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+                                </div>
+                            </div>
+                            <div class="col-10">
+                                <div class="text-muted">Make it Public</div>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-info" href="#" style="width: 30%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-6">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-3">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" id="Verified-User--Streamline-Sharp-Material" height="24" width="24">
+                                        <path fill="#000000" d="m10.9 15.325 5.7 -5.7 -1.05 -1.025 -4.575 4.575 -2.525 -2.525 -1.1 1.1 3.55 3.575Zm1.1 6.65c-2.33335 -0.58335 -4.25 -1.9375 -5.75 -4.0625S4 13.4583 4 10.925V4.974975l8 -3 8 3V10.925c0 2.5333 -0.75 4.8625 -2.25 6.9875S14.33335 21.39165 12 21.975Zm0 -1.55c1.91665 -0.63335 3.47915 -1.8292 4.6875 -3.5875C17.89585 15.07915 18.5 13.1083 18.5 10.925v-4.9L12 3.574975 5.5 6.025v4.9c0 2.1833 0.60415 4.15415 1.8125 5.9125 1.20835 1.7583 2.77085 2.95415 4.6875 3.5875Z" stroke-width="0.5"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-9">
+                                <h1>Security</h1>
+                                <br><br>
+                            </div>
+                            <div class="col-2">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+                                </div>
+                            </div>
+                            <div class="col-10">
+                                <div class="text-muted">Allow these domains only to add the chatbot to their website</div>
+                            </div>
+                            <div class="col-2">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+                                </div>
+                            </div>
+                            <div class="col-10">
+                                <div class="text-muted">Enable rate limiting</div>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-info" href="#" style="width: 30%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 300px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-2">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3">
+                                    <svg viewBox="-0.5 -0.5 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" id="Time-Zone--Streamline-Iconoir" height="24" width="24">
+                                        <path d="M13.706687500000001 7.1733125c0 -3.60825 -2.925125 -6.5333125 -6.533375 -6.5333125S0.64 3.5650625000000002 0.64 7.1733125s2.9250625 6.533375 6.5333125 6.533375" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M7.8266875 0.6722499999999999s1.96 2.5810625 1.96 6.501" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M6.5200000000000005 13.674375000000001s-1.96 -2.581125 -1.96 -6.501125c0 -3.9199374999999996 1.96 -6.501 1.96 -6.501" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M1.051375 9.459999999999999h6.1219375" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M1.051375 4.8866875h12.2439375" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M11.7466875 10.7666875v0.98h0.98" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M11.7466875 14.36c1.4432500000000001 0 2.6133125 -1.1700625 2.6133125 -2.6133125 0 -1.4433125 -1.1700625 -2.613375 -2.6133125 -2.613375 -1.4433125 0 -2.613375 1.1700625 -2.613375 2.613375 0 1.4432500000000001 1.1700625 2.6133125 2.613375 2.6133125Z" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-10">
+                                <h1>Timezone</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <span class="">
+                                    Select the timezone for your bot
+                                </span>
+                            </div>
+                            <div class="col-12">
+                                <select class="form-select" aria-label="Default select example" style="background-color: #9ca3af1f;">
+                                    <option selected>(UTC-06:00) México City</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <span style="color: deepskyblue;">Current selection: (UTC-06:00) México City</span>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-info" href="#" style="width: 30%;">Save</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-6">
+        <div class="row row-cards">
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 250px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-3">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3">
+                                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" id="Envelope-Add--Streamline-Unicons" height="24" width="24">
+                                        <path d="M11.919999999999998 4.08h0.7839999999999999v0.7839999999999999c0 0.20793333333333333 0.08266666666666667 0.4073333333333333 0.22966666666666663 0.5544 0.147 0.147 0.34639999999999993 0.22959999999999997 0.5543333333333333 0.22959999999999997 0.20793333333333333 0 0.4074 -0.08259999999999999 0.5544 -0.22959999999999997 0.147 -0.14706666666666665 0.22959999999999997 -0.3464666666666667 0.22959999999999997 -0.5544V4.08h0.7839999999999999c0.20793333333333333 0 0.4073333333333333 -0.08259999999999999 0.5544 -0.22959999999999997 0.147 -0.14706666666666665 0.22959999999999997 -0.3464666666666667 0.22959999999999997 -0.5544s-0.08259999999999999 -0.4073333333333333 -0.22959999999999997 -0.5544c-0.147 -0.147 -0.3464666666666667 -0.22959999999999997 -0.5544 -0.22959999999999997h-0.7839999999999999V1.728c0 -0.20793333333333333 -0.08259999999999999 -0.4073333333333333 -0.22959999999999997 -0.5544 -0.147 -0.147 -0.3464666666666667 -0.22959999999999997 -0.5544 -0.22959999999999997 -0.20793333333333333 0 -0.4073333333333333 0.08259999999999999 -0.5543333333333333 0.22959999999999997 -0.147 0.14706666666666665 -0.22966666666666663 0.3464666666666667 -0.22966666666666663 0.5544v0.7839999999999999H11.919999999999998c-0.20793333333333333 0 -0.4073333333333333 0.08259999999999999 -0.5543333333333333 0.22959999999999997 -0.147 0.14706666666666665 -0.22966666666666663 0.3464666666666667 -0.22966666666666663 0.5544s0.08266666666666667 0.4073333333333333 0.22966666666666663 0.5544c0.147 0.147 0.34639999999999993 0.22959999999999997 0.5543333333333333 0.22959999999999997Zm3.1359999999999997 3.1359999999999997c-0.20793333333333333 0 -0.4073333333333333 0.08266666666666667 -0.5543333333333333 0.22966666666666663s-0.22966666666666663 0.34639999999999993 -0.22966666666666663 0.5543333333333333v4.704c0 0.20793333333333333 -0.08259999999999999 0.4074 -0.22959999999999997 0.5544s-0.3464666666666667 0.22959999999999997 -0.5544 0.22959999999999997H2.5119999999999996c-0.20793333333333333 0 -0.4073333333333333 -0.08259999999999999 -0.5544 -0.22959999999999997 -0.147 -0.147 -0.22959999999999997 -0.3464666666666667 -0.22959999999999997 -0.5544V5.185466666666667l4.609933333333333 4.617733333333333c0.44099999999999995 0.4404666666666666 1.0388 0.6878666666666666 1.6620666666666666 0.6878666666666666 0.6232666666666666 0 1.2210666666666665 -0.24739999999999998 1.6620666666666666 -0.6878666666666666l1.9364666666666666 -1.9364666666666666c0.14766666666666667 -0.14766666666666667 0.23059999999999997 -0.34786666666666666 0.23059999999999997 -0.5566666666666666s-0.08293333333333333 -0.40900000000000003 -0.23059999999999997 -0.5566c-0.1476 -0.14766666666666667 -0.3478 -0.23059999999999997 -0.5566 -0.23059999999999997s-0.40900000000000003 0.08293333333333333 -0.5566666666666666 0.23059999999999997l-1.9364666666666666 1.9364666666666666c-0.14653333333333332 0.1436 -0.3435333333333333 0.22413333333333332 -0.5488 0.22413333333333332s-0.40226666666666666 -0.08053333333333333 -0.5488 -0.22413333333333332L2.833466666666667 4.08h5.9505333333333335c0.20793333333333333 0 0.4074 -0.08259999999999999 0.5544 -0.22959999999999997 0.147 -0.14706666666666665 0.22959999999999997 -0.3464666666666667 0.22959999999999997 -0.5544s-0.08259999999999999 -0.4073333333333333 -0.22959999999999997 -0.5544c-0.147 -0.147 -0.3464666666666667 -0.22959999999999997 -0.5544 -0.22959999999999997H2.5119999999999996c-0.6237999999999999 0 -1.222 0.24779999999999996 -1.6631333333333331 0.6888666666666667C0.4078 3.642 0.15999999999999998 4.2402 0.15999999999999998 4.864v7.84c0 0.6237333333333333 0.24779999999999996 1.222 0.6888666666666667 1.6631333333333331 0.44113333333333327 0.4410666666666666 1.0393333333333332 0.6888666666666667 1.6631333333333331 0.6888666666666667h10.975999999999999c0.6237333333333333 0 1.222 -0.24779999999999996 1.6631333333333331 -0.6888666666666667 0.4410666666666666 -0.44113333333333327 0.6888666666666667 -1.0393999999999999 0.6888666666666667 -1.6631333333333331V8c0 -0.20793333333333333 -0.08259999999999999 -0.4073333333333333 -0.22959999999999997 -0.5543333333333333s-0.3464666666666667 -0.22966666666666663 -0.5544 -0.22966666666666663Z" fill="#000000" stroke-width="0.6667"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-9">
+                                <h1>Email Branding</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <span class="">
+                                    Email branding and removing FastBots branding is not available for your plan                                
+                                </span>
+                                <br><br>
+                            </div>
+                            <div class="col-12" style="display: flex;justify-content: center;">
+                                <a class="btn btn-success" href="#" style="width: 35%;">Upgrade Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 250px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-3">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3">
+                                    <svg viewBox="-0.5 -0.5 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" id="Dns--Streamline-Iconoir" height="24" width="24">
+                                        <path d="M14.01475 8.1681875V7.5c0 -3.69025 -2.9915625 -6.6818124999999995 -6.6818124999999995 -6.6818124999999995C3.6426874999999996 0.8181875 0.6511250000000001 3.80975 0.6511250000000001 7.5c0 1.5043125 0.49743750000000003 2.8923125 1.3363749999999999 4.009062500000001" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M8.001125 0.8508125s2.0045625 2.6397500000000003 2.0045625 6.6488125v0.66825" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M6.664750000000001 0.8508125S4.6602500000000004 3.4905625000000002 4.6602500000000004 7.499625v0.66825" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M1.072 9.838625H1.9875" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M1.072 5.1613750000000005h12.5221875" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M3.9920625 14.1818125v-4.009062500000001h0.6681874999999999c0.7380625000000001 0 1.3363125 0.5982500000000001 1.3363125 1.3363125v1.3363749999999999c0 0.7380625000000001 -0.5983125 1.3363749999999999 -1.3363125 1.3363749999999999H3.9920625Z" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M8.001125 14.1818125v-4.009062500000001l2.0045625 4.009062500000001v-4.009062500000001" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                        <path d="M12.01025 14.1818125h1.3363125c0.5535625000000001 0 1.0023125 -0.44875 1.0023125 -1.0022499999999999h0c0 -0.5535625000000001 -0.44875 -1.0023125 -1.0023125 -1.0023125H13.0125c-0.5535 0 -1.0022499999999999 -0.44875 -1.0022499999999999 -1.0022499999999999h0c0 -0.5535 0.44875 -1.0023125 1.0022499999999999 -1.0023125h1.0022499999999999" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-9">
+                                <h1>Custom Domain</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <span class="">
+                                    Custom domains are not available for your plan                               
+                                </span>
+                                <br><br>
+                            </div>
+                            <div class="col-12" style="display: flex;justify-content: center;">
+                                <a class="btn btn-success" href="#" style="width: 35%;">Upgrade Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-sm-12 col-lg-12">
+                <div class="card" style="height: 300px;">
+                    <div class="card-header" style="border-bottom: none;">
+                        <div class="row row-cards">
+                            <div class="col-3">
+                                <span class="bg-lightgray-lt text-lightgray avatar me-3" style="background-color: indianred;">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="Trash-Bin-Minimalistic-2--Streamline-Solar-Ar" height="24" width="24">
+                                        <path d="M20.5 6H3.49994" stroke="#ffffff" stroke-linecap="round" stroke-width="1.5"></path>
+                                        <path d="m18.8334 8.5 -0.46 6.8991c-0.177 2.6549 -0.2655 3.9824 -1.1305 4.7916C16.3779 21 15.0475 21 12.3867 21h-0.7734c-2.66076 0 -3.99116 0 -4.85617 -0.8093 -0.86501 -0.8092 -0.95351 -2.1367 -1.1305 -4.7916L5.16669 8.5" stroke="#ffffff" stroke-linecap="round" stroke-width="1.5"></path>
+                                        <path d="M9.17065 4c0.41184 -1.16519 1.52305 -2 2.82925 -2 1.3063 0 2.4175 0.83481 2.8293 2" stroke="#ffffff" stroke-linecap="round" stroke-width="1.5"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="col-9">
+                                <h1>Delete Chatbot</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cards">
+                            <div class="col-12">
+                                <span>
+                                    Deleting a bot is a permanent action that cannot be reversed. Deleting the bot will delete all documents indexed against it and all history.                                
+                                </span>
+                                <br><br>
+                            </div>
+                            <div class="col-2">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+                                </div>
+                            </div>
+                            <div class="col-10">
+                                <div class="text-muted">Yes, I want to delete this bot and all its data permanently.</div>
+                            </div>
+                            <div class="col-12">
+                                <a class="btn btn-secondary" href="#" style="float: right;">Delete</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="background-color: transparent;border-top: none;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
